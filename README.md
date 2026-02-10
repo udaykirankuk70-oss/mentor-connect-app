@@ -1,50 +1,44 @@
-# Welcome to your Expo app 👋
+📱 Mentor Booking App (Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile application built using Expo + React Native that allows:
 
-## Get started
+Mentors (Admin) to manage availability
 
-1. Install dependencies
+Students to book 30-minute time slots
 
-   ```bash
-   npm install
-   ```
+Calendar-based booking with confirmation
 
-2. Start the app
+This project demonstrates frontend architecture, state handling, and UX flow suitable for entry-level roles.
 
-   ```bash
-   npx expo start
-   ```
+🧩 Features
+👨‍🏫 Mentor (Admin Panel)
 
-In the output, you'll find options to open the app in a
+View calendar
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Turn availability ON/OFF for specific dates
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+View booked slots (date & time)
 
-## Get a fresh project
+👩‍🎓 Student (Book a Session)
 
-When you're ready, run:
+Select available date from calendar
 
-```bash
-npm run reset-project
-```
+View available 30-minute slots (10 AM – 6 PM)
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Select a slot
 
-## Learn more
+Confirm booking
 
-To learn more about developing your project with Expo, look at the following resources:
+View booking confirmation on same page
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+🛠️ Tech Stack
 
-## Join the community
+Expo
 
-Join our community of developers creating universal apps.
+React Native
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+TypeScript
+
+react-native-calendars
+
+State management using React Hooks
